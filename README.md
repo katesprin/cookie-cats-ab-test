@@ -9,7 +9,7 @@
 
 In the mobile puzzle game *Cookie Cats*, players hit **gates** that force them to wait or pay before continuing. The team tested moving the first gate from **level 30 to level 40**, randomly assigning new players to each version. This project analyzes the experiment the way an experimentation team would: plan first, check that the experiment is trustworthy, then estimate effects with uncertainty and make a call.
 
-📓 **[Notebook](notebooks/cookie_cats_ab_test.ipynb)** · 🌐 **[Notebook with all outputs (HTML)](reports/cookie_cats_ab_test.html)**
+ **[Notebook](notebooks/cookie_cats_ab_test.ipynb)** ·  **[Notebook with all outputs (HTML)](reports/cookie_cats_ab_test.html)**
 
 ---
 
